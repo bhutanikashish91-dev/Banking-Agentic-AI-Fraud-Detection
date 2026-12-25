@@ -1,0 +1,36 @@
+BANKING RESEARCH AND RISK INTELLIGENCE REPORT
+Generated: 2026-11-22 04:24:40
+=======================================================
+
+LOAN RISK ASSESSMENT
+Monthly Income: 600000
+Loan Amount: 2000
+Credit Score: 800
+Previous Defaults: 1
+Predicted Default Probability: 13.33%
+Predicted Class: LOW
+
+FRAUD ANOMALY DETECTION
+Applications analyzed: 20
+Potential anomalies: 2
+
+AGENT WORKFLOW
+
+    BANKING RISK ASSESSMENT
+
+    Credit Risk: LOW
+
+    Research Findings:
+    Review creditworthiness, repayment capacity and applicable lending policy documents.
+
+    Credit Score: 720
+
+    Loan Amount: 2000.0
+
+    Customer Income: 60000.0
+
+    Final Status: Requires human review.
+    
+
+IMPORTANT DISCLAIMER
+This is an academic demonstration. Predictions and anomaly flags are not validated banking decisions. Human review and independent verification are required.

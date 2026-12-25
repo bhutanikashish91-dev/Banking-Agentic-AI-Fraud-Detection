@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-ollama
+faiss-cpu
+pypdf
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+langgraph
