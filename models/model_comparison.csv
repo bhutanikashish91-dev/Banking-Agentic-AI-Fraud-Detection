@@ -1,0 +1,4 @@
+model,roc_auc_mean,average_precision_mean,f1_mean,precision_mean,recall_mean
+Logistic Regression,1.0,1.0,1.0,1.0,1.0
+Random Forest,1.0,1.0,1.0,1.0,1.0
+Extra Trees,1.0,1.0,1.0,1.0,1.0

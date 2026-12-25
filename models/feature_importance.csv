@@ -1,0 +1,10 @@
+feature,importance_mean,importance_std
+monthly_income,0.0,0.0
+loan_amount,0.0,0.0
+credit_score,0.0,0.0
+previous_defaults,0.0,0.0
+existing_monthly_emi,0.0,0.0
+employment_tenure_years,0.0,0.0
+interest_rate,0.0,0.0
+loan_tenure_months,0.0,0.0
+average_bank_balance,0.0,0.0

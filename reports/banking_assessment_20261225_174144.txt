@@ -1,0 +1,48 @@
+BANKING RESEARCH AND RISK INTELLIGENCE REPORT
+Generated: 2026-12-25 17:41:44
+============================================================
+
+LOAN RISK ASSESSMENT
+Monthly Income: ₹60,000.00
+Loan Amount: ₹500,000.00
+Credit Score: 720
+Previous Defaults: 0
+Existing Monthly EMI: ₹10,000.00
+Employment Tenure: 5.0 years
+Interest Rate: 10.50%
+Loan Tenure: 60 months
+Average Bank Balance: ₹100,000.00
+Estimated Default Probability: 38.23%
+Estimated Non-Default Probability: 61.77%
+Predicted Default Class: 0
+Risk Category: MEDIUM
+Decision Threshold: 0.50
+Assessment Time: 2026-12-25 17:40:52
+
+FRAUD / ANOMALY SCREENING
+Applications Analyzed: 30
+Potential Anomalies: 3
+Other Applications: 27
+
+AGENT WORKFLOW
+Credit Risk Agent: MEDIUM
+Research Agent: Review creditworthiness, repayment capacity and applicable lending policy documents.
+Decision Support Agent: 
+    BANKING RISK ASSESSMENT
+
+    Credit Risk: MEDIUM
+
+    Research Findings:
+    Review creditworthiness, repayment capacity and applicable lending policy documents.
+
+    Credit Score: 720
+
+    Loan Amount: 200000.0
+
+    Customer Income: 60000.0
+
+    Final Status: Requires human review.
+    
+
+IMPORTANT DISCLAIMER
+This is an academic research prototype. Model probabilities and anomaly flags are not validated banking decisions or proof of fraud. Human review, representative data and independent validation are required.

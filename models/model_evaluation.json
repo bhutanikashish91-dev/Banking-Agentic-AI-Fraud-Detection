@@ -1,0 +1,52 @@
+{
+    "model_version": "3.2",
+    "selected_model": "Logistic Regression",
+    "training_records": 16,
+    "testing_records": 4,
+    "cross_validation_splits": 5,
+    "decision_threshold": 0.5,
+    "roc_auc": 1.0,
+    "average_precision": 1.0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "brier_score": 0.06510273826455008,
+    "confusion_matrix": [
+        [
+            2,
+            0
+        ],
+        [
+            0,
+            2
+        ]
+    ],
+    "classification_report": {
+        "0": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+        },
+        "1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+        }
+    }
+}
